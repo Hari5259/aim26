@@ -1,0 +1,6 @@
+# Company Remote Work Policy
+1. Staff can work from home 3 days a week.
+2. Core hours are 10 AM to 4 PM.
+3. Use the VPN for all internal applications.
+4. Report any security incidents to security@company.com.
+5. PTO requests must be submitted 2 weeks in advance.
